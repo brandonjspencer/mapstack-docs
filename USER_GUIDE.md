@@ -93,7 +93,7 @@ and its top-level pages run **horizontally**, and deeper levels stack
 count.
 
 **Left rail:** Pages (the tree as an outline, with search) · Journeys ·
-Comments · Versions. Each opens a panel beside the canvas.
+Comments · Spotlights · Versions. Each opens a panel beside the canvas.
 
 **Canvas toolbar (top right):** who's here · entry points · AI · import ·
 download · Share. (Journeys, entry points and AI appear only if enabled for
@@ -158,6 +158,29 @@ Set the type in the node's **details panel** (Info tab → *Node type*).
 - **Keyboard re-order** — select a node and press **Shift + Arrow** to move it
   among its siblings (←/→ across horizontal tiers, ↑/↓ within vertical stacks).
   Plain arrow keys are intentionally disabled.
+
+### Spotlights
+
+A spotlight lights up the pages you want to talk about and dims the rest of
+the sitemap, which helps when you're walking a group through a big map. Unlike
+a journey it has no order: it's just the pages that matter to this
+conversation. A sitemap can hold as many spotlights as you like.
+
+- **Make one:** open **Spotlights** in the left rail and click **+ New
+  spotlight**. Name it, pick a colour, then click pages on the canvas to add
+  them; click a lit page again to remove it. The panel lists the pages you've
+  chosen. Click **Save spotlight**.
+- **Present with one:** click a spotlight in the panel to turn it on (click it
+  again to turn it off). It stays on when you close the panel, so you have the
+  whole canvas; a pill at the bottom of the canvas names it, and its **✕**
+  turns it off. A page inside a collapsed collection lights the collection
+  card instead.
+- **Change one:** the **⋮** menu on a spotlight has **Edit pages**,
+  **Rename** and **Delete**.
+- Turning a spotlight on only changes your own screen. Anyone on the sitemap
+  can turn one on; editors can create, change and delete them. Spotlights
+  belong to the version they were made on; they aren't copied by **+ New
+  version** or **Save as**, and they don't show on preview links.
 
 ### Collapse, rename, delete
 
