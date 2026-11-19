@@ -546,6 +546,20 @@ map, in your browser.
   at that chip. A linked asset stays while the arrow does, so delete the arrow
   to take it off the card. **+ Add asset** still adds anything else by hand.
 
+### Which buyer questions a card answers
+
+Each phase can list the questions a buyer is asking at that point (click the
+column's heading to write them). A page or resource card's details panel shows
+those questions under **Phase context**, each with a checkbox: tick the ones
+this card answers. The heading counts how many you've ticked ("2 of 4").
+
+- Rewording a question in the phase panel keeps it ticked on the cards that had
+  it. Deleting a question drops it from them.
+- Moving a card to another phase shows that phase's questions, unticked.
+- **Save as**, Option-drag copies and saved journey versions keep the ticks;
+  ⌘Z undoes a tick. On a public preview link the answered questions carry a
+  check mark.
+
 ---
 
 ## Comments & @-mentions
