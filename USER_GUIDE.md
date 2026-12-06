@@ -56,7 +56,7 @@ each showing its count. The dashboard remembers which tab you were on.
   into the editor) or a **Journey Map**. A journey map asks for a name and the
   **source sitemap** whose pages it will step through; it is saved as a
   journey on that sitemap, so it shows up both here and in that sitemap's own
-  journey list. You can also pick its stage model (Click Path, or JTBD
+  journey list. You can also pick its stage model (Pathway, or JTBD
   Content Map where enabled).
 - **Search** — the box in the header filters both tabs as you type (each
   tab's count shows how many match, so you can see hits on the other tab). A
@@ -413,15 +413,15 @@ Opening a journey shows it full-screen as a board, in three bars:
 
 - **Top bar** — the breadcrumb (*Dashboard › Sitemap › journey name*; click
   *Sitemap* to go back to the canvas, or the pencil to rename the journey),
-  then, on the right, who else is here and the **Click Path / Content Map /
+  then, on the right, who else is here and the **Pathway / Content Map /
   Activation Map** switch.
 - **Filter row** — the Paths bar on an Activation Map, Persona / Entry source
-  / Engagement / Industry on a Click Path (*Any* means no filter), or the
+  / Engagement / Industry on a Pathway (*Any* means no filter), or the
   committee picker on a Content Map.
 - **Bottom bar** — **undo / redo** and **Versions** on the left, then the
-  map's counts (or a Click Path's route). On the right: **Share** on an
+  map's counts (or a Pathway's route). On the right: **Share** on an
   Activation Map, **Export CSV** on the other two, and **Regenerate** and
-  **Enrich** on a Click Path.
+  **Enrich** on a Pathway.
 
 Click a card to open its details on the right, with **Details** and
 **Feedback** tabs (the Feedback tab shows how many comments it has).
@@ -667,7 +667,7 @@ or from the project menu (name ▾):
 
 ### Journey map versions
 
-On any journey map (Click Path, Content Map or Activation Map), the
+On any journey map (Pathway, Content Map or Activation Map), the
 **Versions** button in the bottom bar, next to undo/redo, opens that map's
 saved versions.
 
@@ -685,7 +685,7 @@ saved versions.
   don't count toward the 25.
 - **Pages deleted since** — if a sitemap page a card pointed at has been
   deleted since the version was saved, the restored card comes back as a
-  proposed card under its saved title. A Click Path step whose page is gone is
+  proposed card under its saved title. A Pathway step whose page is gone is
   left out.
 - **Undo history** on the board starts fresh after a restore.
 - **Rename** (pencil) and **delete** (trash can — click it, then **Delete**) work
