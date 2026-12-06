@@ -498,6 +498,67 @@ changes, deleting an arrow from the map also removes it from any path, and
 The paths you've chosen are kept in the page's link, so copying the URL — or a
 public preview link — shares the map already filtered.
 
+### Pathways on an Activation Map
+
+A **Pathway** is a journey as one ordered line of pages and channels. It's the
+journey model that used to be called *Click Path*, and it sits beside the
+Content Map and the Activation Map in the journey switch. An Activation Map is
+the whole plan; a Pathway is one route through it. These tools let you compare
+the two and move between them. They're turned on per account (see *Notes on
+availability*).
+
+#### Lay a Pathway over the map
+
+1. In the Paths bar, open the **Pathway** control and pick one of the sitemap's
+   Pathways.
+2. The cards it passes through get numbered orange badges, in the Pathway's
+   order (a card the Pathway returns to shows both numbers). The arrows that
+   already join one step to the next stay lit, and everything else fades.
+3. The control's menu says how many steps are on the map, and lists what's
+   missing:
+   - **No arrow** — two steps that are both on the map but have no arrow
+     between them. Click one to select its card.
+   - **Not on map** — a step with no matching card, including a detached card.
+     A channel step whose card isn't linked to its entry point says so; link
+     the card to the entry point and it will match.
+   - **By name** — a channel step matched to a channel card by its name,
+     because that card isn't linked to an entry point yet.
+
+A step matches a card by what they share: a page step by its page, a channel
+step by its entry point. When a page or channel sits on the map more than once,
+the overlay prefers the card the previous step has an arrow to, then the first
+card not already used. Laying a Pathway over a map changes nothing; ✕ removes
+it. Picking a From filter or a saved path clears the overlay, and the other way
+round.
+
+#### Save it as a path
+
+**Save as a path**, in the same menu, keeps the arrows that are lit as a
+saved path on the map. It takes the Pathway's name and colour and opens the new
+path straight away. Steps with no arrow between them have nothing to keep, and
+the menu tells you how many were left out. In the **From** menu the saved path
+reads *from* and the Pathway's name under its own. Saving the same Pathway twice
+makes two paths. Editors can save; ⌘Z undoes it.
+
+#### Make a Pathway from a saved path
+
+A route icon on a saved path's row turns it into a Pathway. It needs the path to
+be **one line**: every card has at most one arrow out and one in, one card
+starts it, and nothing loops back or sits apart. If it isn't, MapStack says
+where it splits or joins and makes nothing.
+
+- Pages in the sitemap become page steps and channels linked to an entry
+  point become channel steps, in order.
+- Other cards can't go in a Pathway and are skipped: resource cards, pages
+  that aren't in the sitemap yet, and channels with no entry point. A page that
+  appears twice is kept once. The confirmation lists everything it will skip.
+- Every step starts in the **Unstaged** column; move them into stages on the
+  Pathway.
+- The path then reads *from* the new Pathway, and its route icon goes away.
+
+Making a Pathway can't be undone with ⌘Z. To take it back, delete the Pathway
+from the Journeys list.
+
 ### Card pictures on an Activation Map
 
 **Page cards** and **resource cards** on an Activation Map can show a picture
@@ -779,6 +840,8 @@ Some features are gated per-account and only appear if enabled for you:
   **Page Collections** are feature-flagged.
 - **Pages from the content library** (adding and swapping) come with the
   Journey Activation Map feature.
+- **Pathways** (laying one over an Activation Map, saving it as a path, and
+  making a Pathway from a saved path) is feature-flagged.
 - **Import/export** is available to everyone.
 
 If you expect a feature and don't see it, it may not be enabled for your
