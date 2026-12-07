@@ -504,8 +504,8 @@ A **Pathway** is a journey as one ordered line of pages and channels. It's the
 journey model that used to be called *Click Path*, and it sits beside the
 Content Map and the Activation Map in the journey switch. An Activation Map is
 the whole plan; a Pathway is one route through it. These tools let you compare
-the two and move between them. They're turned on per account (see *Notes on
-availability*).
+the two and move between them. Everyone can lay a Pathway over a map; saving
+and making paths and Pathways is for editors.
 
 #### Lay a Pathway over the map
 
@@ -558,6 +558,36 @@ where it splits or joins and makes nothing.
 
 Making a Pathway can't be undone with ⌘Z. To take it back, delete the Pathway
 from the Journeys list.
+
+### Sub-journeys
+
+A **sub-journey** opens one arrow of an Activation Map into the few steps that
+move a buyer from one card to the next. Each step is a **signal** (what the
+buyer did, or what we noticed), a **trigger** (the rule that fires on it) or an
+**action** (what we do about it), and a step can sit on any channel, so one
+sub-journey can run from a page view, to an email, to sales outreach. It is the
+fourth journey model, beside Pathway, Content Map and Activation Map.
+
+- **Make one.** Click an arrow on the map and, in its details, choose **Add a
+  sub-journey**. MapStack names it after the two cards, attaches it to the arrow
+  and opens it.
+- **Build it.** The board shows the arrow's two cards at the ends (*From* and
+  *To*) with the steps between them. **Add a step** adds a signal, a trigger or
+  an action; each step has its text, an optional channel and notes, can move
+  earlier or later, and can be deleted. Rename the sub-journey in the top bar.
+- **Find it on the map.** An arrow with a sub-journey carries a small
+  magnifier. Its details show the sub-journey with **Open** and **Detach**.
+- **Reuse it.** On another arrow, choose **Use an existing one** to attach the
+  same sub-journey. When it is on several arrows, its board lists them and
+  shows the two cards of whichever one you pick. Reuse is within one sitemap.
+- **Go back.** **Back to the map** returns to the map the arrow is on.
+
+Sub-journeys are listed on the Dashboard (marked *Sub-journey*) but not in the
+journeys panel beside the sitemap. Deleting one only removes the link from its
+arrows. **Save as** copies sub-journeys with the arrows that use them. They are
+not in journey map versions or the public preview, and have no comments or
+export yet. Editors make and change them; viewers can open them. They are
+turned on per account (see *Notes on availability*).
 
 ### Card pictures on an Activation Map
 
@@ -841,7 +871,8 @@ Some features are gated per-account and only appear if enabled for you:
 - **Pages from the content library** (adding and swapping) come with the
   Journey Activation Map feature.
 - **Pathways** (laying one over an Activation Map, saving it as a path, and
-  making a Pathway from a saved path) is feature-flagged.
+  making a Pathway from a saved path) is on for everyone.
+- **Sub-journeys** are feature-flagged.
 - **Import/export** is available to everyone.
 
 If you expect a feature and don't see it, it may not be enabled for your
