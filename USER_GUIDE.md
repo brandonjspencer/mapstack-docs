@@ -571,20 +571,31 @@ fourth journey model, beside Pathway, Content Map and Activation Map.
 - **Make one.** Click an arrow on the map and, in its details, choose **Add a
   sub-journey**. MapStack names it after the two cards, attaches it to the arrow
   and opens it.
-- **Build it.** The board shows the arrow's two cards at the ends (*From* and
-  *To*) with the steps between them. **Add a step** adds a signal, a trigger or
-  an action; each step has its text, an optional channel and notes, can move
-  earlier or later, and can be deleted. Rename the sub-journey in the top bar.
+- **See it on the map.** Opening a sub-journey keeps you on the same canvas:
+  every other card fades away, the arrow's two cards pull together and then
+  move apart, and the steps appear between them. **Back to the map** runs it in
+  reverse. If you open a sub-journey from a link or after a reload, it finds its
+  map and does the same. A sub-journey that isn't on any arrow yet shows the same
+  canvas with placeholder cards at each end.
+- **Build it.** **Add a step** adds a signal, a trigger or an action. Each card
+  has its text, an optional channel and a note, and a **⋮** menu to move it
+  earlier or later or delete it. Click a card to open its **details panel**:
+  what happens, type, channel, notes and a **picture** (upload, paste or drop an
+  image; a picture shows at the top of the card). Close the panel with **Esc**,
+  the **✕**, or a click on the empty canvas. Rename the sub-journey in the bar
+  at the top.
+- **Move around.** Pinch or Ctrl/⌘-scroll to zoom the canvas, scroll with two
+  fingers or drag the background to pan, and double-click the background to fit
+  everything again. The buttons along the top and bottom stay the same size.
 - **Find it on the map.** An arrow with a sub-journey carries a small
-  magnifier. Its details show the sub-journey with **Open** and **Detach**.
+  waypoints icon. Its details show the sub-journey with **Open** and **Detach**.
 - **Reuse it.** On another arrow, choose **Use an existing one** to attach the
-  same sub-journey. When it is on several arrows, its board lists them and
-  shows the two cards of whichever one you pick. Reuse is within one sitemap.
-- **Go back.** **Back to the map** returns to the map the arrow is on.
+  same sub-journey. When it is on several arrows, the bar lists them and shows
+  the two cards of whichever one you pick. Reuse is within one sitemap.
 
 Sub-journeys are listed on the Dashboard (marked *Sub-journey*) but not in the
 journeys panel beside the sitemap. Deleting one only removes the link from its
-arrows. **Save as** copies sub-journeys with the arrows that use them. They are
+arrows. **Save as** copies sub-journeys and their steps with the arrows that use them (step pictures are not copied). They are
 not in journey map versions or the public preview, and have no comments or
 export yet. Editors make and change them; viewers can open them. They are
 turned on per account (see *Notes on availability*).
