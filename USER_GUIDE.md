@@ -613,8 +613,7 @@ Sub-journeys are listed on the Dashboard (marked *Sub-journey*) but not in the
 journeys panel beside the sitemap. Deleting one only removes the link from its
 arrows. **Save as** copies sub-journeys, their steps and the arrows between them, with the map arrows that use them (step pictures are not copied). They are
 not in journey map versions or the public preview, and have no comments or
-export yet. Editors make and change them; viewers can open them. They are
-turned on per account (see *Notes on availability*).
+export yet. Editors make and change them; viewers can open them.
 
 ### Card pictures on an Activation Map
 
@@ -899,7 +898,7 @@ Some features are gated per-account and only appear if enabled for you:
   Journey Activation Map feature.
 - **Pathways** (laying one over an Activation Map, saving it as a path, and
   making a Pathway from a saved path) is on for everyone.
-- **Sub-journeys** are feature-flagged.
+- **Sub-journeys** are on for everyone.
 - **Import/export** is available to everyone.
 
 If you expect a feature and don't see it, it may not be enabled for your
