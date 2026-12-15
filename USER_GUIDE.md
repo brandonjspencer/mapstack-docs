@@ -577,13 +577,29 @@ fourth journey model, beside Pathway, Content Map and Activation Map.
   reverse. If you open a sub-journey from a link or after a reload, it finds its
   map and does the same. A sub-journey that isn't on any arrow yet shows the same
   canvas with placeholder cards at each end.
-- **Build it.** **Add a step** adds a signal, a trigger or an action. Each card
-  has its text, an optional channel and a note, and a **⋮** menu to move it
-  earlier or later or delete it. Click a card to open its **details panel**:
-  what happens, type, channel, notes and a **picture** (upload, paste or drop an
-  image; a picture shows at the top of the card). Close the panel with **Esc**,
-  the **✕**, or a click on the empty canvas. Rename the sub-journey in the bar
-  at the top.
+- **Build it.** **Add a step** adds a signal, a trigger or an action at the
+  end. Each card has its text, an optional channel and a note, and a **⋮** menu
+  to move it, stack it or delete it. Click a card to open its **details panel**:
+  what happens, type, channel, notes, a **picture** (upload, paste or drop an
+  image; a picture shows at the top of the card) and the arrows into and out of
+  it. Close the panel with **Esc**, the **✕**, or a click on the empty canvas.
+  Rename the sub-journey in the bar at the top.
+- **Move and stack.** Drag a step by the handle that appears on its top edge.
+  Drop it in the gap between two columns to make a new column there, or on the
+  box that appears above or below a card to **stack** it in that column. A
+  stacked step forks off the step before it, so one signal can lead to two
+  different triggers, or one trigger to two actions. It starts with an arrow
+  coming in and none going out: where it goes next is yours to draw (see
+  below). The arrows follow when you move or delete a step, so the flow stays
+  joined. The **⋮** menu does the same
+  without dragging: **Move left / right / up / down**, **Stack with previous /
+  next**.
+- **Draw the arrows.** The arrows between steps are yours to change. Drag from
+  the dot on a step's right edge to another step, or to the To card, to add an
+  arrow; the cards that can receive it light up. Click an arrow to select it and
+  press **✕** (or **Delete**) to remove it. In a step's details, **Leads to**
+  and **Comes from** list its arrows and add more. Arrows can fork, merge and
+  loop back to an earlier step.
 - **Move around.** Pinch or Ctrl/⌘-scroll to zoom the canvas, scroll with two
   fingers or drag the background to pan, and double-click the background to fit
   everything again. The buttons along the top and bottom stay the same size.
@@ -595,7 +611,7 @@ fourth journey model, beside Pathway, Content Map and Activation Map.
 
 Sub-journeys are listed on the Dashboard (marked *Sub-journey*) but not in the
 journeys panel beside the sitemap. Deleting one only removes the link from its
-arrows. **Save as** copies sub-journeys and their steps with the arrows that use them (step pictures are not copied). They are
+arrows. **Save as** copies sub-journeys, their steps and the arrows between them, with the map arrows that use them (step pictures are not copied). They are
 not in journey map versions or the public preview, and have no comments or
 export yet. Editors make and change them; viewers can open them. They are
 turned on per account (see *Notes on availability*).
